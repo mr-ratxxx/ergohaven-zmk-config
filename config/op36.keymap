@@ -405,17 +405,17 @@
         funct {
             bindings = <
                 /* funct B L */
-                &hml_tog LGUI NAV_MOUSE_L_LAYER
+                &tog NAV_MOUSE_L_LAYER
                 &kp F9
                 &kp F8
                 &kp F7
-                &tog NUM_LAYER
+                &tog NAV_MOUSE_L_LAYER
                 /* funct B R */
-                &tog NUM_LAYER
+                &tog NAV_MOUSE_R_LAYER
                 &kp F7
                 &kp F8
                 &kp F9
-                &hmr_tog LGUI NAV_MOUSE_R_LAYER
+                &tog NAV_MOUSE_R_LAYER
 
                 /* funct C L */
                 &hml_tog LGUI NAV_L_LAYER
