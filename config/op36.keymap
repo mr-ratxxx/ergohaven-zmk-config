@@ -441,7 +441,7 @@
                 &kp F10
                 &kp F11
                 &kp F12
-                &to RGUI BASE_LAYER
+                &to BASE_LAYER
 
                 /* num T L */
                 &kp TAB
