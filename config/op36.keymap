@@ -477,7 +477,7 @@
                 &hml LSHFT N4
                 &kp MINUS
                 /* num C R */
-                &kp MINUS
+                &to NUM_LAYER
                 &hmr RSHIFT N4
                 &hmr RIGHT_ALT N5
                 &hmr RCTRL N6
@@ -490,7 +490,7 @@
                 &kp N1
                 &kp EQUAL
                 /* num D R */
-                &kp EQUAL
+                &tog NUM_LAYER
                 &kp N1
                 &kp N2
                 &kp N3
