@@ -405,7 +405,7 @@
         funct {
             bindings = <
                 /* funct B L */
-                &tog NAV_MOUSE_L_LAYER
+                &my_caps_word
                 &kp F9
                 &kp F8
                 &kp F7
@@ -415,10 +415,10 @@
                 &kp F7
                 &kp F8
                 &kp F9
-                &tog NAV_MOUSE_R_LAYER
+                &my_caps_word
 
                 /* funct C L */
-                &hml_tog LGUI NAV_L_LAYER
+                &hml_tog LGUI NUM_LAYER
                 &hml LCTRL F6
                 &hml LALT F5
                 &hml LSHIFT F4
@@ -428,20 +428,20 @@
                 &hmr RSHFT F4
                 &hmr RALT F5
                 &hmr RCTRL F6
-                &hmr_tog RGUI NAV_R_LAYER
+                &hmr_tog RGUI NUM_LAYER
 
                 /* funct D L */
                 &to BASE_LAYER
                 &kp F12
                 &kp F11
                 &kp F10
-                &to BASE_LAYER
+                &to SYMB_LAYER
                 /* funct D R */
                 &to BASE_LAYER
                 &kp F10
                 &kp F11
                 &kp F12
-                &to BASE_LAYER
+                &to SYMB_LAYER
 
                 /* num T L */
                 &kp TAB
@@ -477,7 +477,7 @@
                 &hml LSHFT N4
                 &kp MINUS
                 /* num C R */
-                &to NUM_LAYER
+                &kp MINUS
                 &hmr RSHIFT N4
                 &hmr RIGHT_ALT N5
                 &hmr RCTRL N6
@@ -490,7 +490,7 @@
                 &kp N1
                 &kp EQUAL
                 /* num D R */
-                &tog NUM_LAYER
+                &kp EQUAL
                 &kp N1
                 &kp N2
                 &kp N3

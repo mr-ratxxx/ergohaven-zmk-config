@@ -426,49 +426,7 @@
                     bindings = <&kp RS(N7)>;
                     key-positions = <7 8>;
                     layers = <NUM_LAYER>;
-                };
-
-        num_lock_l {
-            bindings = <&to NUM_LAYER>;
-            key-positions = <10 11 12>;
-            require-prior-idle-ms = <150>;
-            layers = <NUM_LAYER>;
-        };
-
-        num_lock_r {
-            bindings = <&tog NUM_LAYER>;
-            key-positions = <7 8 17 18>;
-            require-prior-idle-ms = <150>;
-            layers = <NUM_LAYER>;
-        };
-        
-        symb_lock_l {
-            bindings = <&to SYMB_LAYER>;
-            key-positions = <10 11 12>;
-            require-prior-idle-ms = <150>;
-            layers = <SYMB_LAYER>;
-        };
-
-        symb_lock_r {
-            bindings = <&to SYMB_LAYER>;
-            key-positions = <7 8 17 18>;
-            require-prior-idle-ms = <150>;
-            layers = <SYMB_LAYER>;
-        };
-        
-        funct_lock_l {
-            bindings = <&to FUNCT_LAYER>;
-            key-positions = <10 11 12>;
-            require-prior-idle-ms = <150>;
-            layers = <FUNCT_LAYER>;
-        };
-
-        funct_lock_r {
-            bindings = <&to FUNCT_LAYER>;
-            key-positions = <7 8 17 18>;
-            require-prior-idle-ms = <150>;
-            layers = <FUNCT_LAYER>;
-        };                
+                };                
 
         symb_n1_l {
             bindings = <&kp RS(N1)>;
