@@ -422,9 +422,9 @@
                 &hml LCTRL F6
                 &hml LALT F5
                 &hml LSHIFT F4
-                &my_caps_word
+                &tog NAV_L_LAYER
                 /* funct C R */
-                &my_caps_word
+                &tog NAV_R_LAYER
                 &hmr RSHFT F4
                 &hmr RALT F5
                 &hmr RCTRL F6
