@@ -436,9 +436,10 @@
         };
 
         num_lock_r {
-            bindings = <&to NUM_LAYER>;
+            bindings = <&tog NUM_LAYER>;
             key-positions = <7 8 17 18>;
             require-prior-idle-ms = <150>;
+            layers = <NUM_LAYER>;
         };
         
         symb_lock_l {
