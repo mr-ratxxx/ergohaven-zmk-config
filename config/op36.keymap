@@ -409,9 +409,9 @@
                 &kp F9
                 &kp F8
                 &kp F7
-                &tog NAV_MOUSE_L_LAYER
+                &to BASE_LAYER
                 /* funct B R */
-                &tog NAV_MOUSE_R_LAYER
+                &to BASE_LAYER
                 &kp F7
                 &kp F8
                 &kp F9
@@ -431,13 +431,13 @@
                 &hmr_tog RGUI NUM_LAYER
 
                 /* funct D L */
-                &to BASE_LAYER
+                &tog NAV_MOUSE_L_LAYER
                 &kp F12
                 &kp F11
                 &kp F10
                 &to SYMB_LAYER
                 /* funct D R */
-                &to BASE_LAYER
+                &tog NAV_MOUSE_R_LAYER
                 &kp F10
                 &kp F11
                 &kp F12
@@ -462,9 +462,9 @@
                 &kp N9
                 &kp N8
                 &kp N7
-                &kp EQUAL
+                &to BASE_LAYER
                 /* num B R */
-                &kp EQUAL
+                &to BASE_LAYER
                 &kp N7
                 &kp N8
                 &kp N9
@@ -515,9 +515,9 @@
                 &mt LCTRL RS(N4)
                 &kp LEFT_PARENTHESIS
                 &kp RIGHT_PARENTHESIS
-                &none
+                &to BASE_LAYER
                 /* symb B R */
-                &none
+                &to BASE_LAYER
                 &kp LEFT_PARENTHESIS
                 &kp RIGHT_PARENTHESIS
                 &mt RCTRL RS(N4)
