@@ -563,13 +563,13 @@
         base_lbkt_combos {
             bindings = <&kp LBKT>;
             key-positions = <6 7>;
-            layers = <BASE_LAYER BASE_ADD_LAYER>;
+            layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
 
         base_rbkt_combos {
             bindings = <&kp RBKT>;
             key-positions = <8 7>;
-            layers = <BASE_LAYER BASE_ADD_LAYER>;
+            layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
         
         base_lbkt_combos_mirror {
