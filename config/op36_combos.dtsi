@@ -7,17 +7,17 @@
         compatible = "zmk,combos";
                 
         /* mo-start */
-        to_base_l {
+        to-base-l {
             bindings = <&to BASE_LAYER>;
             key-positions = <2 3 12 13>;
         };
         
-        to_base_r {
+        to-base-r {
             bindings = <&to BASE_LAYER>;
             key-positions = <6 7 16 17>;                    
         };
         
-        to_base_mirror_r {
+        to-base-mirror-r {
             bindings = <&tog BASE_MIRROR_LAYER>;
             key-positions = <0 1 2>;
             layers = <
@@ -29,7 +29,7 @@
             >;            
         };
         
-        to_base_mirror_l {
+        to-base-mirror-l {
             bindings = <&tog BASE_MIRROR_LAYER>;
             key-positions = <7 8 9>;
             layers = <
@@ -43,25 +43,25 @@
         /* mo-end */
         
         /* nav-start */
-        back_l {
+        back-l {
             bindings = <&kp RG(LEFT_BRACKET)>;
             key-positions = <12 13>;
             layers = <FUNCT_LAYER>;
         };
 
-        forward_l {
+        forward-l {
             bindings = <&kp RG(RIGHT_BRACKET)>;
             key-positions = <11 12>;
             layers = <FUNCT_LAYER>;
         };
 
-        back_r {
+        back-r {
             bindings = <&kp RG(LEFT_BRACKET)>;
             key-positions = <16 17>;
             layers = <FUNCT_LAYER>;
         };
 
-        forward_r {
+        forward-r {
             bindings = <&kp RG(RIGHT_BRACKET)>;
             key-positions = <17 18>;
             layers = <FUNCT_LAYER>;
@@ -70,99 +70,99 @@
         /* nav-end */
         
         /* mouse-start */
-        pg_down_l {
+        pg-down-l {
             bindings = <&kp PAGE_DOWN>;
             key-positions = <11 1>;
         };
 
-        pg_down_r {
+        pg-down-r {
             bindings = <&kp PAGE_DOWN>;
             key-positions = <18 8>;
         };        
         
-        cmd_pg_up_l {
+        cmd-pg-up-l {
             bindings = <&kp PAGE_UP>;
             key-positions = <12 2>;
         };
 
-        cmd_pg_up_r {
+        cmd-pg-up-r {
             bindings = <&kp PAGE_UP>;
             key-positions = <7 17>;
         };
 
-        m_down_l {
+        m-down-l {
             bindings = <&msc SCRL_DOWN>;
             key-positions = <11 21>;
         };
 
-        m_down_r {
+        m-down-r {
             bindings = <&msc SCRL_DOWN>;
             key-positions = <18 28>;
         };
 
-        m_up_l {
+        m-up-l {
             bindings = <&msc SCRL_UP>;
             key-positions = <12 22>;
         };
 
-        m_up_r {
+        m-up-r {
             bindings = <&msc SCRL_UP>;
             key-positions = <17 27>;
         };
 
-        m_left_l {
+        m-left-l {
             bindings = <&msc SCRL_LEFT>;
             key-positions = <10 20>;
         };
 
-        m_left_r {
+        m-left-r {
             bindings = <&msc SCRL_LEFT>;
             key-positions = <16 26>;
         };
 
-        m_right_l {
+        m-right-l {
             bindings = <&msc SCRL_RIGHT>;
             key-positions = <13 23>;
         };
 
-        m_right_r {
+        m-right-r {
             bindings = <&msc SCRL_RIGHT>;
             key-positions = <19 29>;
         };        
         /* mouse-end */
         
         /* system-start */
-        caps_world {
+        caps-world {
             bindings = <&my_caps_word>;
             key-positions = <16 13 17 12>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_MIRROR_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };        
         
-        ui_revert {
+        ui-revert {
             bindings = <&kp RG(Z)>;
             key-positions = <6 7>;
             layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
         };
 
-        uio_repeat {
+        uio-repeat {
             bindings = <&kp LS(LG(Z))>;
             key-positions = <7 8>;
             layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
         };
 
-        ui_revert_l {
+        ui-revert-l {
             bindings = <&kp RG(Z)>;
             key-positions = <2 3>;
             layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
         };
 
-        uio_repeat_l {
+        uio-repeat-l {
             bindings = <&kp LS(LG(Z))>;
             key-positions = <2 1>;
             layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
         };        
         
-        all_cmd_tab_l {
+        all-cmd-tab-l {
             bindings = <&kp LG(TAB)>;
             key-positions = <2 1>;
             require-prior-idle-ms = <150>;
@@ -184,7 +184,7 @@
                         >;
         };
 
-        all_cmd_tab_r {
+        all-cmd-tab-r {
             bindings = <&kp LG(TAB)>;
             require-prior-idle-ms = <150>;
             key-positions = <9 8>;
@@ -207,7 +207,7 @@
         };        
         /* system-end */                
 
-        from_layers_to_adj_layer {
+        from-layers-to-adj-layer {
             bindings = <&tog ADJ_LAYER>;
             key-positions = <9 8>;
             layers = <FUNCT_LAYER
@@ -215,7 +215,7 @@
             ADJ_LAYER>;
         };
 
-        mouse1_ml_l {
+        mouse1-ml-l {
             bindings = <&mkp MB1>;
             key-positions = <13 12>;
             require-prior-idle-ms = <150>;
@@ -225,7 +225,7 @@
             >;
         };
 
-        mouse2_ml_l {
+        mouse2-ml-l {
             bindings = <&mkp MB2>;
             key-positions = <13 12 11>;
             require-prior-idle-ms = <150>;
@@ -235,7 +235,7 @@
             >;
         };
 
-        mouse1_ml_r {
+        mouse1-ml-r {
             bindings = <&mkp MB1>;
             key-positions = <16 17>;
             require-prior-idle-ms = <150>;
@@ -245,7 +245,7 @@
             >;
         };
 
-        mouse2_ml_r {
+        mouse2-ml-r {
             bindings = <&mkp MB2>;
             key-positions = <16 17 18>;
             require-prior-idle-ms = <150>;
@@ -271,7 +271,7 @@
             >;            
         };
 
-        mouse2_r {
+        mouse2-r {
             bindings = <&mkp MB2>;
             key-positions = <26 27 28>;
             layers = <
@@ -287,7 +287,7 @@
             >;            
         };
 
-        mouse1_l {
+        mouse1-l {
             bindings = <&mkp MB1>;
             key-positions = <22 23>;
             require-prior-idle-ms = <150>;
@@ -309,7 +309,7 @@
             >;
         };
 
-        mouse2_l {
+        mouse2-l {
             bindings = <&mkp MB2>;
             key-positions = <21 22 23>;
             require-prior-idle-ms = <150>;
@@ -331,7 +331,7 @@
             >;            
         };
 
-        mouse1_up_r {
+        mouse1-up-r {
             bindings = <&mkp MB1>;
             key-positions = <7 6>;
             require-prior-idle-ms = <150>;
@@ -343,7 +343,7 @@
             >;
         };
 
-        mouse2_up_r {
+        mouse2-up-r {
             bindings = <&mkp MB2>;
             key-positions = <6 7 8>;
             require-prior-idle-ms = <150>;
@@ -355,7 +355,7 @@
             >;
         };
 
-        mouse1_up_l {
+        mouse1-up-l {
             bindings = <&mkp MB1>;
             key-positions = <3 2>;
             require-prior-idle-ms = <150>;
@@ -367,7 +367,7 @@
             >;
         };
 
-        mouse2_up_l {
+        mouse2-up-l {
             bindings = <&mkp MB2>;
             key-positions = <3 2 1>;
             require-prior-idle-ms = <150>;
@@ -380,181 +380,181 @@
         };
         
         /* kp-start */
-        all_enter_r {
+        all-enter-r {
             bindings = <&kp ENTER>;
             key-positions = <27 28>;
             require-prior-idle-ms = <70>;
         };
 
-        all_enter_l {
+        all-enter-l {
             bindings = <&kp ENTER>;
             key-positions = <22 21>;
             require-prior-idle-ms = <70>;
         };
 
-        num_n0_l {
+        num-n0-l {
             bindings = <&kp N0>;
             key-positions = <23 22>;
             layers = <NUM_LAYER>;
         };
 
-        num_n0_r {
+        num-n0-r {
             bindings = <&kp N0>;
             key-positions = <26 27>;
             layers = <NUM_LAYER>;
         };
         
-        num_dot_l {
+        num-dot-l {
                     bindings = <&kp DOT>;
                     key-positions = <2 3>;
                     layers = <NUM_LAYER>;
                 };
                
-        num_dot_ru_l {
+        num-dot-ru-l {
                     bindings = <&kp RS(N7)>;
                     key-positions = <1 2>;
                     layers = <NUM_LAYER>;
                 };        
         
-        num_dot_r {
+        num-dot-r {
                     bindings = <&kp DOT>;
                     key-positions = <6 7>;
                     layers = <NUM_LAYER>;
                 };
 
-        num_dot_ru_r {
+        num-dot-ru-r {
                     bindings = <&kp RS(N7)>;
                     key-positions = <7 8>;
                     layers = <NUM_LAYER>;
                 };                
 
-        symb_n1_l {
+        symb-n1-l {
             bindings = <&kp RS(N1)>;
             key-positions = <2 3>;
             layers = <SYMB_LAYER>;
         };
         
-        symb_n1_r {
+        symb-n1-r {
             bindings = <&kp RS(N1)>;
             key-positions = <6 7>;
             layers = <SYMB_LAYER>;      
         };
         
-        symb_question_l {
+        symb-question-l {
             bindings = <&kp RS(SLASH)>;
             key-positions = <1 2>;
             layers = <SYMB_LAYER>;
         };
         
-        symb_question_r {
+        symb-question-r {
             bindings = <&kp RS(SLASH)>;
             key-positions = <7 8>;
             layers = <SYMB_LAYER>;      
         };
         
-        symb_slash_combo_l {
+        symb-slash-combo-l {
             bindings = <&kp SLASH>;
             key-positions = <12 13>;
             require-prior-idle-ms = <150>;
             layers = <SYMB_LAYER>;
         };
         
-        symb_bslash_combo_l {
+        symb-bslash-combo-l {
             bindings = <&kp BSLH>;
             key-positions = <11 12>;
             require-prior-idle-ms = <150>;
             layers = <SYMB_LAYER>;
         };        
         
-        symb_down_minus_combo_l {
+        symb-down-minus-combo-l {
                     bindings = <&kp RS(MINUS)>;
                     key-positions = <11 12>;
                     require-prior-idle-ms = <150>;
                     layers = <SYMB_LAYER>;
                 };
         
-        symb_down_minus_combo_r {
+        symb-down-minus-combo-r {
             bindings = <&kp RS(MINUS)>;
             key-positions = <16 17>;
             require-prior-idle-ms = <150>;
             layers = <SYMB_LAYER>;
         };
         
-        symb_down_equals_combo_l {
+        symb-down-equals-combo-l {
                     bindings = <&kp RS(EQUAL)>;
                     key-positions = <12 13>;
                     require-prior-idle-ms = <150>;
                     layers = <SYMB_LAYER>;
                 };
         
-        symb_down_equals_combo_r {
+        symb-down-equals-combo-r {
             bindings = <&kp RS(EQUAL)>;
             key-positions = <17 18>;
             require-prior-idle-ms = <150>;
             layers = <SYMB_LAYER>;
         };
         
-        symb_dog_l {
+        symb-dog-l {
             bindings = <&kp RS(N2)>;
             key-positions = <1 3>;
             layers = <SYMB_LAYER>;
         };
                         
-        symb_dog_r {
+        symb-dog-r {
             bindings = <&kp RS(N2)>;
             key-positions = <6 8>;
             layers = <SYMB_LAYER>;
         };                        
 
-        symb_resh_l {
+        symb-resh-l {
             bindings = <&kp RS(N3)>;
             key-positions = <11 13>;
             layers = <SYMB_LAYER>;
         };
         
-        symb_resh_r {
+        symb-resh-r {
             bindings = <&kp RS(N3)>;
             key-positions = <16 18>;
             layers = <SYMB_LAYER>;
         };
         
-        symb_percent_l {
+        symb-percent-l {
             bindings = <&kp RS(N5)>;
             key-positions = <21 23>;
             layers = <SYMB_LAYER>;      
         };        
                 
-        symb_percent_r {
+        symb-percent-r {
             bindings = <&kp RS(N5)>;
             key-positions = <26 28>;
             layers = <SYMB_LAYER>;      
         };                                               
         
-        all_caps_l {
+        all-caps-l {
             bindings = <&kp CAPS>;
             key-positions = <40 41 24 23>;
             require-prior-idle-ms = <150>;
         };
         
-        base_slash {
+        base-slash {
                     bindings = <&kp SLASH>;
                     key-positions = <17 18>;
                     layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
                 };
                 
-        base_bslh {
+        base-bslh {
             bindings = <&kp BSLH>;
             key-positions = <18 19>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };                
         
-        base_ru_e {
+        base-ru-e {
             bindings = <&kp BSLH>;
             key-positions = <2 3>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
         
-        base_mirror_ru_e {
+        base-mirror-ru-e {
             bindings = <&kp BSLH>;
             key-positions = <6 7>;
             layers = <BASE_MIRROR_LAYER>;
@@ -566,37 +566,37 @@
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
 
-        base_rbkt_combos {
+        base-rbkt-combos {
             bindings = <&kp RBKT>;
             key-positions = <8 7>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
         
-        base_lbkt_combos_mirror {
+        base-lbkt-combos-mirror {
             bindings = <&kp LBKT>;
             key-positions = <2 3>;
             layers = <BASE_MIRROR_LAYER>;
         };
 
-        base_rbkt_combos_mirror {
+        base-rbkt-combos-mirror {
             bindings = <&kp RBKT>;
             key-positions = <1 2>;
             layers = <BASE_MIRROR_LAYER>;
         };        
 
-        base_caps_combo_l {
+        base-caps-combo-l {
             bindings = <&kp CAPS>;
             key-positions = <14 13>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
         
-        base_space_combo_r {
+        base-space-combo-r {
             bindings = <&kp SPACE>;
             key-positions = <28 29>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };        
 
-        all_esc_combo_l_up {
+        all-esc-combo-l-up {
             bindings = <&kp ESC>;
             key-positions = <0 1>;
                         layers = <
@@ -617,7 +617,7 @@
                         >;
         };
         
-        all_esc_combo_l_down {
+        all-esc-combo-l-down {
             bindings = <&kp ESC>;
             key-positions = <23 24>;
                         layers = <
@@ -639,7 +639,7 @@
             require-prior-idle-ms = <150>;
         };
         
-        all_esc_combo_l_down2 {
+        all-esc-combo-l-down2 {
                     bindings = <&kp ESC>;
                     key-positions = <20 21>;
                                 layers = <
@@ -663,37 +663,37 @@
         /* kp-end */
         
         /* bt */
-        bt_0 {
+        bt-0 {
             bindings = <&bt BT_SEL 0>;
             key-positions = <0 1 2>;
             layers = <LAYERS_LAYER>;
         };
 
-        bt_1 {
+        bt-1 {
             bindings = <&bt BT_SEL 1>;
             key-positions = <1 2 3>;
             layers = <LAYERS_LAYER>;
         };
 
-        bt_2 {
+        bt-2 {
             bindings = <&bt BT_SEL 2>;
             key-positions = <2 3 4>;
             layers = <LAYERS_LAYER>;
         };
 
-        bt_3 {
+        bt-3 {
             bindings = <&bt BT_SEL 3>;
             key-positions = <5 6 7>;
             layers = <LAYERS_LAYER>;
         };
 
-        bt_4 {
+        bt-4 {
             bindings = <&bt BT_SEL 4>;
             key-positions = <6 7 8>;
             layers = <LAYERS_LAYER>;
         };
 
-        bt_clear {
+        bt-clear {
             bindings = <&bt BT_CLR_ALL>;
             key-positions = <2 3 4 5 6 7>;
             layers = <LAYERS_LAYER>;
@@ -701,37 +701,37 @@
         /* bt-end */
         
         /* funct-start */
-        funct_f1_l {
+        funct-f1-l {
             bindings = <&kp F1>;
             key-positions = <1 3>;
             layers = <FUNCT_LAYER>;
         };        
         
-        funct_f2_l {
+        funct-f2-l {
             bindings = <&kp F2>;
             key-positions = <11 13>;
             layers = <FUNCT_LAYER>;
         };
         
-        funct_f3_l {
+        funct-f3-l {
             bindings = <&kp F3>;
             key-positions = <21 23>;
             layers = <FUNCT_LAYER>;
         };
         
-        funct_f1_r {
+        funct-f1-r {
             bindings = <&kp F1>;
             key-positions = <6 8>;
             layers = <FUNCT_LAYER>;
         };        
         
-        funct_f2_r {
+        funct-f2-r {
             bindings = <&kp F2>;
             key-positions = <16 18>;
             layers = <FUNCT_LAYER>;
         };
         
-        funct_f3_r {
+        funct-f3-r {
             bindings = <&kp F3>;
             key-positions = <26 28>;
             layers = <FUNCT_LAYER>;
@@ -739,37 +739,37 @@
         /* funct-end */
         
         /* 4*3-start */
-        base_t {
+        base-t {
             bindings = <&kp T>;
             key-positions = <1 3>;
             layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
         };
 
-        base_g {
+        base-g {
             bindings = <&kp G>;
             key-positions = <11 13>;
             layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
         };
         
-        base_b {
+        base-b {
             bindings = <&kp B>;
             key-positions = <21 23>;
             layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
         };
         
-        base_y {
+        base-y {
             bindings = <&kp Y>;
             key-positions = <6 8>;
             layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
         };
         
-        base_h {
+        base-h {
             bindings = <&kp H>;
             key-positions = <16 18>;
             layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
         };
         
-        base_n {
+        base-n {
             bindings = <&kp N>;
             key-positions = <26 28>;
             layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
