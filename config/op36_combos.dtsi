@@ -560,7 +560,7 @@
             layers = <BASE_MIRROR_LAYER>;
         };        
         
-        base_lbkt_combos {
+        base-lbkt-combos {
             bindings = <&kp LBKT>;
             key-positions = <6 7>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
