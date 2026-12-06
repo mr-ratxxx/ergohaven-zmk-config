@@ -141,25 +141,25 @@
         ui-revert {
             bindings = <&kp RG(Z)>;
             key-positions = <6 7>;
-            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
+            layers = <FUNCT_LAYER>;
         };
 
         uio-repeat {
             bindings = <&kp LS(LG(Z))>;
             key-positions = <7 8>;
-            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
+            layers = <FUNCT_LAYER>;
         };
 
         ui-revert-l {
             bindings = <&kp RG(Z)>;
             key-positions = <2 3>;
-            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
+            layers = <FUNCT_LAYER>;
         };
 
         uio-repeat-l {
             bindings = <&kp LS(LG(Z))>;
             key-positions = <2 1>;
-            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
+            layers = <FUNCT_LAYER>;
         };        
         
         all-cmd-tab-l {
