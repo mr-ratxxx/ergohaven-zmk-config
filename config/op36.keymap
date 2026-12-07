@@ -447,9 +447,9 @@
                 /* num T L */
                 &kp TAB
                 &kp SPACE
-                &kp DELETE
+                &lt FUNCT_LAYER DEL
                 /* num T R */
-                &kp ESC
+                &lt FUNCT_LAYER ESC
                 &kp CAPSLOCK
                 &kp BACKSPACE
             >;
@@ -500,9 +500,9 @@
                 /* symb T L */
                 &kp TAB
                 &kp SPACE
-                &kp DELETE
+                &lt FUNCT_LAYER DEL
                 /* symb T R */
-                &kp ESC
+                &lt FUNCT_LAYER ESC
                 &kp CAPSLOCK
                 &kp BACKSPACE
             >;
