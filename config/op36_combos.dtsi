@@ -700,10 +700,16 @@
         };        
         /* bt-end */
         
-        /* funct-start */
-        funct-to-mouse-l {
-            bindings = <&kp F1>;
-            key-positions = <1 3>;
+        /* funct-start */        
+        funct-to-nav-r {
+            bindings = <&tog NAV_R_LAYER>;
+            key-positions = <16 17 18 19>;
+            layers = <FUNCT_LAYER>;
+        };
+        
+        funct-to-mouse-r {
+            bindings = <&tog NAV_MOUSE_R_LAYER>;
+            key-positions = <26 27 28 29>;
             layers = <FUNCT_LAYER>;
         };        
         
