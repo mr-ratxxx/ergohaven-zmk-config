@@ -37,7 +37,7 @@
         base {
             bindings = <
                 /* base B L */
-                &lt LAYERS_LAYER Q
+                &lt MEDIA_LAYER Q
                 &layer_hold NUM_LAYER W
                 &lt BASE_MIRROR_LAYER E
                 &layer_hold SYMB_LAYER R
@@ -47,7 +47,7 @@
                 &layer_hold SYMB_LAYER U
                 &lt BASE_MIRROR_LAYER I
                 &layer_hold NUM_LAYER O
-                &lt LAYERS_LAYER P
+                &lt MEDIA_LAYER P
 
                 /* base C L */
                 &hml LGUI A
@@ -173,9 +173,9 @@
                 &kp DOT
                 &kp COMMA
                 &kp M
-                &lt LAYERS_LAYER N
+                &lt MEDIA_LAYER N
                 /* base-m D R */
-                &lt LAYERS_LAYER B
+                &lt MEDIA_LAYER B
                 &kp V
                 &kp C
                 &kp X
@@ -311,6 +311,7 @@
                 &kp UP
                 &kp DOWN
                 &kp RIGHT_ARROW
+                
                 /* nav-m-r C L */
                 &kp LGUI
                 &kp LCTRL
@@ -400,59 +401,6 @@
                 &trans
             >;
             display-name = "nav-mouse-l";
-        };
-
-        funct {
-            bindings = <
-                /* funct B L */
-                &my_caps_word
-                &kp F9
-                &kp F8
-                &kp F7
-                &to BASE_LAYER
-                /* funct B R */
-                &to BASE_LAYER
-                &kp F7
-                &kp F8
-                &kp F9
-                &my_caps_word
-
-                /* funct C L */
-                &hml_tog LGUI NUM_LAYER
-                &hml LCTRL F6
-                &hml LALT F5
-                &hml LSHIFT F4
-                &tog NAV_L_LAYER
-                /* funct C R */
-                &tog NAV_R_LAYER
-                &hmr RSHFT F4
-                &hmr RALT F5
-                &hmr RCTRL F6
-                &hmr_tog RGUI NUM_LAYER
-
-                /* funct D L */
-                &tog NAV_MOUSE_L_LAYER
-                &kp F12
-                &kp F11
-                &kp F10
-                &to SYMB_LAYER
-                /* funct D R */
-                &tog NAV_MOUSE_R_LAYER
-                &kp F10
-                &kp F11
-                &kp F12
-                &to SYMB_LAYER
-
-                /* num T L */
-                &kp TAB
-                &kp SPACE
-                &kp DELETE
-                /* num T R */
-                &kp ESC
-                &kp CAPSLOCK
-                &kp BACKSPACE
-            >;
-            display-name = "funct";
         };
 
         num {
@@ -613,6 +561,59 @@
             >;
             label = "layers";
         };
+        
+        funct {
+            bindings = <
+                /* funct B L */
+                &my_caps_word
+                &kp F9
+                &kp F8
+                &kp F7
+                &to BASE_LAYER
+                /* funct B R */
+                &to BASE_LAYER
+                &kp F7
+                &kp F8
+                &kp F9
+                &my_caps_word
+
+                /* funct C L */
+                &hml_tog LGUI NUM_LAYER
+                &hml LCTRL F6
+                &hml LALT F5
+                &hml LSHIFT F4
+                &tog NAV_L_LAYER
+                /* funct C R */
+                &tog NAV_R_LAYER
+                &hmr RSHFT F4
+                &hmr RALT F5
+                &hmr RCTRL F6
+                &hmr_tog RGUI NUM_LAYER
+
+                /* funct D L */
+                &tog NAV_MOUSE_L_LAYER
+                &kp F12
+                &kp F11
+                &kp F10
+                &tog SYMB_LAYER
+                /* funct D R */
+                &tog NAV_MOUSE_R_LAYER
+                &kp F10
+                &kp F11
+                &kp F12
+                &tog SYMB_LAYER
+
+                /* num T L */
+                &kp TAB
+                &kp SPACE
+                &kp DELETE
+                /* num T R */
+                &kp ESC
+                &kp CAPSLOCK
+                &kp BACKSPACE
+            >;
+            display-name = "funct";
+        };        
 
         adj {
             bindings = <

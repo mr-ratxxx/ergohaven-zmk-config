@@ -12,7 +12,7 @@
 #define FUNCT_LAYER 7
 #define NUM_LAYER 8
 #define SYMB_LAYER 9
-#define LAYERS_LAYER 10
+#define MEDIA_LAYER 10
 #define ADJ_LAYER 11
 #define BASE_OVERRIDE_LAYER 12
 #define BASE_ADD_OVERRIDE_LAYER 13
@@ -422,7 +422,7 @@
         FROM_LAYERS_TO_ADJ_LAYER {
             bindings = <&tog ADJ_LAYER>;
             key-positions = <10 11>;
-            layers = <FUNCT_LAYER LAYERS_LAYER ADJ_LAYER>;
+            layers = <FUNCT_LAYER MEDIA_LAYER ADJ_LAYER>;
         };
 
         ENTER_R {
@@ -531,25 +531,25 @@
         UI_REVERT {
             bindings = <&kp RG(Z)>;
             key-positions = <20 19>;
-            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
+            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER MEDIA_LAYER>;
         };
 
         UIO_REPEAT {
             bindings = <&kp LS(LG(Z))>;
             key-positions = <20 21>;
-            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
+            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER MEDIA_LAYER>;
         };
 
         UI_REVERT_L {
             bindings = <&kp RG(Z)>;
             key-positions = <15 16>;
-            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
+            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER MEDIA_LAYER>;
         };
 
         UIO_REPEAT_L {
             bindings = <&kp LS(LG(Z))>;
             key-positions = <14 15>;
-            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER LAYERS_LAYER>;
+            layers = <FUNCT_LAYER BASE_OVERRIDE_LAYER MEDIA_LAYER>;
         };
 
         CAPS_WORLD {
@@ -872,7 +872,7 @@
 
               /* base-m T L */
               &lt SYMB_LAYER LBKT
-              &lt LAYERS_LAYER RIGHT_BRACKET
+              &lt MEDIA_LAYER RIGHT_BRACKET
               &lt NUM_LAYER BACKSPACE
               &lt NAV_R_LAYER RG(RC(SPACE))
               &lt FUNCT_LAYER ESC
@@ -880,7 +880,7 @@
               &lt FUNCT_LAYER DEL
               &lt NAV_L_LAYER SPACE
               &lt SYMB_LAYER TAB
-              &lt LAYERS_LAYER MINUS
+              &lt MEDIA_LAYER MINUS
               &lt NUM_LAYER EQUAL                            
             >;
       display-name = "base-mirror";

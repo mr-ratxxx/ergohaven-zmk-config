@@ -11,10 +11,10 @@
 #define NAV_L_LAYER 4
 #define NAV_MOUSE_R_LAYER 5
 #define NAV_MOUSE_L_LAYER 6
-#define FUNCT_LAYER 7
-#define NUM_LAYER 8
-#define SYMB_LAYER 9
-#define LAYERS_LAYER 10
+#define NUM_LAYER 7
+#define SYMB_LAYER 8
+#define MEDIA_LAYER 9
+#define FUNCT_LAYER 10
 #define ADJ_LAYER 11
 #define BASE_OVERRIDE_LAYER 12
 #define BASE_ADD_OVERRIDE_LAYER 13
