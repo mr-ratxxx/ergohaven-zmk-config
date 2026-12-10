@@ -712,7 +712,7 @@
             bindings = <&tog NAV_MOUSE_L_LAYER>;
             key-positions = <20 21 22 23>;
             layers = <FUNCT_LAYER>;
-        };s
+        };
                 
         funct-tog-nav-r {
             bindings = <&tog NAV_R_LAYER>;
