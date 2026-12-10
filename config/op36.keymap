@@ -578,7 +578,7 @@
                 &my_caps_word
 
                 /* funct C L */
-                &hml_tog LGUI NUM_LAYER
+                &hml_to LGUI NUM_LAYER
                 &hml LCTRL F6
                 &hml LALT F5
                 &hml LSHIFT F4
@@ -588,20 +588,20 @@
                 &hmr RSHFT F4
                 &hmr RALT F5
                 &hmr RCTRL F6
-                &hmr_tog RGUI NUM_LAYER
+                &hmr_to RGUI NUM_LAYER
 
                 /* funct D L */
                 &tog NAV_MOUSE_L_LAYER
                 &kp F12
                 &kp F11
                 &kp F10
-                &tog SYMB_LAYER
+                &to SYMB_LAYER
                 /* funct D R */
                 &tog NAV_MOUSE_R_LAYER
                 &kp F10
                 &kp F11
                 &kp F12
-                &tog SYMB_LAYER
+                &to SYMB_LAYER
 
                 /* num T L */
                 &kp TAB

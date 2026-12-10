@@ -701,12 +701,7 @@
         /* bt-end */
         
         /* funct-start */
-        funct-to-base-l {
-            bindings = <&to BASE_LAYER>;
-            key-positions = <0 1 2 3>;
-            layers = <FUNCT_LAYER>;
-        };
-        
+               
         funct-tog-nav-l {
             bindings = <&tog NAV_L_LAYER>;
             key-positions = <10 11 12 13>;
@@ -717,13 +712,7 @@
             bindings = <&tog NAV_MOUSE_L_LAYER>;
             key-positions = <20 21 22 23>;
             layers = <FUNCT_LAYER>;
-        };
-
-        funct-to-base-r {
-            bindings = <&to BASE_LAYER>;
-            key-positions = <6 7 8 9>;
-            layers = <FUNCT_LAYER>;
-        };        
+        };s
                 
         funct-tog-nav-r {
             bindings = <&tog NAV_R_LAYER>;
