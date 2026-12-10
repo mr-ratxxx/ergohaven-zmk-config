@@ -591,11 +591,11 @@
                 &hmr_to RGUI NUM_LAYER
 
                 /* funct D L */
-                &tog NAV_MOUSE_L_LAYER
+                &to SYMB_LAYER
                 &kp F12
                 &kp F11
                 &kp F10
-                &to SYMB_LAYER
+                &tog NAV_MOUSE_L_LAYER                
                 /* funct D R */
                 &tog NAV_MOUSE_R_LAYER
                 &kp F10
