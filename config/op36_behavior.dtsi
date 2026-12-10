@@ -92,6 +92,8 @@ hml_tog: home_row_mod_left_tog {
                  SLASH BACKSLASH
                  EQUAL PLUS STAR GRAVE
                  SPACE
+                 BACKSPACE DELETE
+                 UP_ARROW DOWN_ARROW LEFT_ARROW RIGHT_ARROW
              >;
          };
                     
