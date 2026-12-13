@@ -706,7 +706,7 @@
         };
         
         bt-out-none-r {
-            bindings = <&out OUT_TOG1>;
+            bindings = <&out OUT_TOG>;
             key-positions = <5 15>;
             layers = <MEDIA_LAYER>;
         };                        
