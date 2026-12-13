@@ -700,14 +700,14 @@
         };
         
         bt-out-none-l {
-            bindings = <&out OUT_TOG>;
+            bindings = <&out OUT_NONE>;
             key-positions = <4 14>;
             layers = <MEDIA_LAYER>;
         };
         
         bt-out-none-r {
-            bindings = <&out OUT_TOG>;
-            key-positions = <5 15>;
+            bindings = <&out OUT_NONE>;
+            key-positions = <5 15>
             layers = <MEDIA_LAYER>;
         };                        
         /* bt-end */
