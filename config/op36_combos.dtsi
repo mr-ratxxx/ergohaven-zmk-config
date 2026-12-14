@@ -713,7 +713,7 @@
         
         bt-out-none-r {
             bindings = <&out OUT_NONE>;
-            key-positions = <5 15>
+            key-positions = <5 15>;
             layers = <MEDIA_LAYER>;
         };                        
         /* bt-end */
