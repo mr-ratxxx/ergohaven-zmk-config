@@ -703,7 +703,19 @@
             bindings = <&bt BT_CLR_ALL>;
             key-positions = <2 3 4 5 6 7>;
             layers = <MEDIA_LAYER>;
-        };                        
+        };
+        
+        to-empty-l {
+            bindings = <&to EMPTY_LAYER>;
+            key-positions = <4 14>;
+            layers = <MEDIA_LAYER>;
+        };
+        
+        to-empty-r {
+            bindings = <&to EMPTY_LAYER>;
+            key-positions = <5 15>;
+            layers = <MEDIA_LAYER>;
+        };                                        
         /* bt-end */
         
         /* funct-start */

@@ -491,7 +491,6 @@
 
         media {
             bindings = <
-
                 /* media B L */
                 &none
                 &kp C_MUTE
@@ -762,5 +761,30 @@
             >;
             display-name = "base-add-ovv";
         };
+        
+        empty {
+            bindings = <
+                /* empty B L */
+                &none &none &none &none &none
+                /* empty B R */
+                &none &none &none &none &none
+
+                /* empty C L */
+                &none &none &none &none &none
+                /* empty C R */
+                &none &none &none &none &none
+
+                /* empty D L */
+                &none &none &none &none &none
+                /* empty D R */
+                &none &none &none &none &none
+
+                /* empty T L */
+                &none &none &none
+                /* empty T R */
+                &none &none &none
+            >;
+            display-name = "empty";
+        };        
     };
 };
