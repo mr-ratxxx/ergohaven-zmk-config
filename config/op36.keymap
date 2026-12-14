@@ -491,27 +491,28 @@
 
         media {
             bindings = <
+
                 /* media B L */
                 &none
                 &kp C_MUTE
                 &kp C_VOLUME_DOWN
                 &kp C_VOLUME_UP
-                &OUT_BLE
+                &out OUT_BLE
                 /* media B R */
-                &OUT_BLE
+                &out OUT_BLE
                 &kp C_VOLUME_UP
                 &kp C_VOLUME_DOWN
                 &kp C_MUTE
                 &none
 
                 /* media C L */
-                &OUT_BLE
+                &none
                 &kp C_PLAY_PAUSE
                 &kp C_PREV
                 &kp C_NEXT
-                &none
+                &out OUT_USB
                 /* media C R */
-                &none
+                &out OUT_USB
                 &kp C_NEXT
                 &kp C_PREV
                 &kp C_PLAY_PAUSE
