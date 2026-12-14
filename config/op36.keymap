@@ -492,7 +492,7 @@
         media {
             bindings = <
                 /* media B L */
-                &OUT_BLE
+                &none
                 &kp C_MUTE
                 &kp C_VOLUME_DOWN
                 &kp C_VOLUME_UP
