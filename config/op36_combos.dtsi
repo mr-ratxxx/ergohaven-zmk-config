@@ -136,7 +136,13 @@
             bindings = <&my_caps_word>;
             key-positions = <16 13 17 12>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_MIRROR_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
-        };        
+        };
+        
+        caps-world-2 {
+                    bindings = <&my_caps_word>;
+                    key-positions = <16 34>;
+                    layers = <BASE_LAYER BASE_ADD_LAYER BASE_MIRROR_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
+                };        
         
         ui-revert {
             bindings = <&kp RG(Z)>;

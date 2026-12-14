@@ -497,9 +497,9 @@
                 &kp C_MUTE
                 &kp C_VOLUME_DOWN
                 &kp C_VOLUME_UP
-                &out OUT_BLE
+                &to BASE_LAYER
                 /* media B R */
-                &out OUT_BLE
+                &to BASE_LAYER
                 &kp C_VOLUME_UP
                 &kp C_VOLUME_DOWN
                 &kp C_MUTE
@@ -510,9 +510,9 @@
                 &kp C_PLAY_PAUSE
                 &kp C_PREV
                 &kp C_NEXT
-                &out OUT_USB
+                &out OUT_BLE
                 /* media C R */
-                &out OUT_USB
+                &out OUT_BLE
                 &kp C_NEXT
                 &kp C_PREV
                 &kp C_PLAY_PAUSE
@@ -523,9 +523,9 @@
                 &none
                 &kp F14
                 &kp F15
-                &none
+                &out OUT_USB
                 /* media D R */
-                &none
+                &out OUT_USB
                 &kp F15
                 &kp F14
                 &none
