@@ -706,16 +706,28 @@
         };
         
         to-empty-l {
-            bindings = <&to EMPTY_LAYER>;
+            bindings = <&tog_on EMPTY_LAYER>;
             key-positions = <4 14>;
             layers = <MEDIA_LAYER>;
         };
         
         to-empty-r {
-            bindings = <&to EMPTY_LAYER>;
+            bindings = <&tog_on EMPTY_LAYER>;
             key-positions = <5 15>;
             layers = <MEDIA_LAYER>;
-        };                                        
+        };
+        
+        fromo-empty-l {
+            bindings = <&tog_on BASE_LAYER>;
+            key-positions = <14 24>;
+            layers = <MEDIA_LAYER>;
+        };
+        
+        fromo-empty-r {
+            bindings = <&tog_on BASE_LAYER>;
+            key-positions = <15 25>;
+            layers = <MEDIA_LAYER>;
+        };                                                
         /* bt-end */
         
         /* funct-start */
