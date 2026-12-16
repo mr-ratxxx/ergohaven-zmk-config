@@ -134,7 +134,7 @@
         /* system-start */
         caps-world-l {
              bindings = <&my_caps_word>;
-             key-positions = <12 13 31>;
+             key-positions = <12 13>;
              layers = <
                 NAV_L_LAYER
              >;
@@ -142,7 +142,7 @@
         
         caps-world-r {
              bindings = <&my_caps_word>;
-             key-positions = <16 17 34>;
+             key-positions = <16 17>;
              layers = <
                 NAV_R_LAYER
              >;
