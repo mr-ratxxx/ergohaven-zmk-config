@@ -134,26 +134,20 @@
         /* system-start */
         caps-world-l {
              bindings = <&my_caps_word>;
-             key-positions = <12 13 32>;
+             key-positions = <12 13 31>;
              layers = <
-                                         BASE_LAYER
-                                         BASE_ADD_LAYER
-                                         BASE_MIRROR_LAYER
-                                         BASE_OVERRIDE_LAYER
-                                         BASE_ADD_OVERRIDE_LAYER
-                                     >;
+                NAV_L_LAYER
+                NAV_R_LAYER
+             >;
         };
         
         caps-world-r {
              bindings = <&my_caps_word>;
-             key-positions = <16 17 33>;
+             key-positions = <16 17 34>;
              layers = <
-                                                      BASE_LAYER
-                                                      BASE_ADD_LAYER
-                                                      BASE_MIRROR_LAYER
-                                                      BASE_OVERRIDE_LAYER
-                                                      BASE_ADD_OVERRIDE_LAYER
-                                                  >;
+                NAV_L_LAYER
+                NAV_R_LAYER
+             >;
         };        
         
         ui-revert {
