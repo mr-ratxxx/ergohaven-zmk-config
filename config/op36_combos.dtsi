@@ -135,13 +135,25 @@
         caps-world-l {
              bindings = <&my_caps_word>;
              key-positions = <12 13 32>;
-             layers = <FUNCT_LAYER>;
+             layers = <
+                                         BASE_LAYER
+                                         BASE_ADD_LAYER
+                                         BASE_MIRROR_LAYER
+                                         BASE_OVERRIDE_LAYER
+                                         BASE_ADD_OVERRIDE_LAYER
+                                     >;
         };
         
         caps-world-r {
              bindings = <&my_caps_word>;
              key-positions = <16 17 33>;
-             layers = <FUNCT_LAYER>;
+             layers = <
+                                                      BASE_LAYER
+                                                      BASE_ADD_LAYER
+                                                      BASE_MIRROR_LAYER
+                                                      BASE_OVERRIDE_LAYER
+                                                      BASE_ADD_OVERRIDE_LAYER
+                                                  >;
         };        
         
         ui-revert {
