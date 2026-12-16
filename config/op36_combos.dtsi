@@ -134,13 +134,13 @@
         /* system-start */
         caps-world-l {
              bindings = <&my_caps_word>;
-             key-positions = <13 31>;
+             key-positions = <12 13 31>;
              layers = <BASE_LAYER BASE_ADD_LAYER BASE_MIRROR_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
         
         caps-world-r {
              bindings = <&my_caps_word>;
-             key-positions = <16 34>;
+             key-positions = <16 17 34>;
              layers = <BASE_LAYER BASE_ADD_LAYER BASE_MIRROR_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };        
         
@@ -706,28 +706,16 @@
         };
         
         to-empty-l {
-            bindings = <&tog_on EMPTY_LAYER>;
+            bindings = <&to EMPTY_LAYER>;
             key-positions = <4 14>;
             layers = <MEDIA_LAYER>;
         };
         
         to-empty-r {
-            bindings = <&tog_on EMPTY_LAYER>;
+            bindings = <&to EMPTY_LAYER>;
             key-positions = <5 15>;
             layers = <MEDIA_LAYER>;
         };
-        
-        fromo-empty-l {
-            bindings = <&tog_on BASE_LAYER>;
-            key-positions = <14 24>;
-            layers = <MEDIA_LAYER>;
-        };
-        
-        fromo-empty-r {
-            bindings = <&tog_on BASE_LAYER>;
-            key-positions = <15 25>;
-            layers = <MEDIA_LAYER>;
-        };                                                
         /* bt-end */
         
         /* funct-start */
