@@ -137,7 +137,6 @@
              key-positions = <12 13 31>;
              layers = <
                 NAV_L_LAYER
-                NAV_R_LAYER
              >;
         };
         
@@ -145,7 +144,6 @@
              bindings = <&my_caps_word>;
              key-positions = <16 17 34>;
              layers = <
-                NAV_L_LAYER
                 NAV_R_LAYER
              >;
         };        
