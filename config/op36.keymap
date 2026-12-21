@@ -584,13 +584,13 @@
                 &kp F3
 
                 /* num T L */
-                &tog SYMB_LAYER
-                &tog NUM_LAYER
-                &trans
+                &kp TAB
+                &kp SPACE
+                &kp DEL
                 /* num T R */
-                &trans
-                &tog SYMB_LAYER
-                &tog NUM_LAYER
+                &kp ESC
+                &kp CAPS
+                &kp BACKSPACE
             >;
             display-name = "funct";
         };        
