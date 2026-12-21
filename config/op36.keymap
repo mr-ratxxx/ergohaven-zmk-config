@@ -545,7 +545,7 @@
         funct {
             bindings = <
                 /* funct B L */
-                &my_caps_word
+                &kp F1
                 &kp F9
                 &kp F8
                 &kp F7
@@ -555,10 +555,10 @@
                 &kp F7
                 &kp F8
                 &kp F9
-                &my_caps_word
+                &kp F1
 
                 /* funct C L */
-                &hml_tog LGUI NUM_LAYER
+                &hml LGUI F2
                 &hml LCTRL F6
                 &hml LALT F5
                 &hml LSHIFT F4
@@ -568,10 +568,10 @@
                 &hmr RSHFT F4
                 &hmr RALT F5
                 &hmr RCTRL F6
-                &hmr_tog RGUI NUM_LAYER
+                &hmr RGUI F2
 
                 /* funct D L */
-                &tog SYMB_LAYER
+                &kp F3
                 &kp F12
                 &kp F11
                 &kp F10
@@ -581,7 +581,7 @@
                 &kp F10
                 &kp F11
                 &kp F12
-                &tog SYMB_LAYER
+                &kp F3
 
                 /* num T L */
                 &kp TAB
