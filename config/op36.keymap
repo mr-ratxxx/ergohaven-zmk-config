@@ -585,12 +585,12 @@
 
                 /* num T L */
                 &tog SYMB_LAYER
-                &my_caps_word
-                &none
+                &tog NUM_LAYER
+                &trans
                 /* num T R */
-                &none
-                &my_caps_word
-                &my_caps_word
+                &trans
+                &tog SYMB_LAYER
+                &tog NUM_LAYER
             >;
             display-name = "funct";
         };        
