@@ -584,13 +584,13 @@
                 &kp F3
 
                 /* num T L */
-                &kp TAB
-                &kp SPACE
-                &kp DELETE
+                &tog SYMB_LAYER
+                &my_caps_word
+                &none
                 /* num T R */
-                &kp ESC
-                &kp CAPSLOCK
-                &kp BACKSPACE
+                &none
+                &my_caps_word
+                &my_caps_word
             >;
             display-name = "funct";
         };        
