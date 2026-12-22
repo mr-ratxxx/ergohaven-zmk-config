@@ -18,15 +18,15 @@
             bindings = <
                 /* base B L*/
                 &lt MEDIA_LAYER Q
-                &layer_hold NUM_LAYER W
+                &layer_hold BASE_ADD_LAYER W
                 &lt BASE_MIRROR_LAYER E
-                &layer_hold SYMB_LAYER R
-                &kp T
+                &layer_hold BASE_MIRROR_LAYER R
+                &layer_hold MEDIA_LAYER T
                 /* base B R */
-                &kp Y
-                &layer_hold SYMB_LAYER U
+                &layer_hold MEDIA_LAYER Y
+                &layer_hold BASE_MIRROR_LAYER U
                 &lt BASE_MIRROR_LAYER I
-                &layer_hold NUM_LAYER O
+                &layer_hold BASE_ADD_LAYER O
                 &lt MEDIA_LAYER P
 
                 /* base C L */
@@ -71,41 +71,41 @@
             bindings = <
                 /* base-add B L */
                 &none
-                &my_caps_word
-                &kp DOWN
-                &kp UP
+                &none
+                &none
+                &none
                 &none
                 /* base-add B R */
                 &none
-                &kp UP
-                &kp DOWN
-                &my_caps_word
+                &none
+                &none
+                &none
                 &none
 
                 /* base-add C L */
                 &none
-                &kp LS(LA(L))
-                &msc SCRL_DOWN
-                &msc SCRL_UP
+                &none
+                &none
+                &none
                 &none
                 /* base-add C R */
                 &none
-                &msc SCRL_UP
-                &msc SCRL_DOWN
-                &kp LS(LA(L))
+                &none
+                &none
+                &none
                 &none
 
                 /* base-add D L */
                 &none
-                &kp LS(LA(K))
-                &kp PAGE_DOWN
-                &kp PAGE_UP
+                &none
+                &none
+                &none
                 &none
                 /* base-add D R */
                 &none
-                &kp PAGE_UP
-                &kp PAGE_DOWN
-                &kp LS(LA(K))
+                &none
+                &none
+                &none
                 &none
 
                 /* base-add T L */
@@ -176,10 +176,10 @@
         nav-r {
             bindings = <
                 /* nav-r B L */
-                &mmv MOVE_X(MMV_SLOW_ALT_SPEED_L)
-                &mmv MOVE_Y(MMV_SLOW_ALT_SPEED_D)
-                &mmv MOVE_Y(MMV_SLOW_ALT_SPEED_U)
-                &mmv MOVE_X(MMV_SLOW_ALT_SPEED_R)
+                &msc SCRL_LEFT
+                &msc SCRL_DOWN
+                &msc SCRL_UP
+                &msc SCRL_RIGHT
                 &to BASE_LAYER
                 /* nav-r B R */
                 &to BASE_LAYER
@@ -236,10 +236,10 @@
                 &to BASE_LAYER
                 /* nav-l B R */
                 &to BASE_LAYER
-                &kp LEFT_ARROW
-                &kp UP
-                &kp DOWN
-                &kp RIGHT_ARROW
+                &msc SCRL_LEFT
+                &msc SCRL_UP
+                &msc SCRL_DOWN                
+                &msc SCRL_RIGHT
                 /* nav-l C L */
                 &kp LEFT_ARROW
                 &kp DOWN
@@ -254,17 +254,17 @@
                 &kp LGUI
 
                 /* nav-l D L */
-                &mmv MOVE_X(MMV_SUPER_FAST_SPEED_L)
-                &mmv MOVE_Y(MMV_SUPER_FAST_SPEED_D)
-                &mmv MOVE_Y(MMV_SUPER_FAST_SPEED_U)
-                &mmv MOVE_X(MMV_SUPER_FAST_SPEED_R)
+                &mmv MOVE_X(MMV_FAST_SPEED_L)
+                &mmv MOVE_Y(MMV_FAST_SPEED_D)
+                &mmv MOVE_Y(MMV_FAST_SPEED_U)
+                &mmv MOVE_X(MMV_FAST_SPEED_R)
                 &msc SCRL_DOWN
                 /* nav-l D R */
                 &msc SCRL_DOWN
-                &mmv MOVE_X(MMV_FAST_SPEED_L)
-                &mmv MOVE_Y(MMV_FAST_SPEED_U)
-                &mmv MOVE_Y(MMV_FAST_SPEED_D)
-                &mmv MOVE_X(MMV_FAST_SPEED_R)
+                &mmv MOVE_X(MMV_SUPER_FAST_SPEED_L)
+                &mmv MOVE_Y(MMV_SUPER_FAST_SPEED_U)
+                &mmv MOVE_Y(MMV_SUPER_FAST_SPEED_D)
+                &mmv MOVE_X(MMV_SUPER_FAST_SPEED_R)
                 /* nav-l T L */
                 &trans
                 &lt BASE_OVERRIDE_LAYER SPACE
