@@ -134,17 +134,17 @@
         /* system-start */
         caps-world-l {
              bindings = <&my_caps_word>;
-             key-positions = <11 12 13>;
+             key-positions = <22 23>;
              layers = <
-                NAV_L_LAYER
+                FUNCT_LAYER
              >;
         };
         
         caps-world-r {
              bindings = <&my_caps_word>;
-             key-positions = <16 17 18>;
+             key-positions = <26 27>;
              layers = <
-                NAV_R_LAYER
+                FUNCT_LAYER
              >;
         };        
         
@@ -216,6 +216,38 @@
                         >;
         };        
         /* system-end */                
+
+        to-num-l {
+             bindings = <&to NUM_LAYER>;
+             key-positions = <13 14>;
+             layers = <
+                FUNCT_LAYER
+             >;
+        };
+        
+        to-num-r {
+             bindings = <&to NUM_LAYER>;
+             key-positions = <15 16>;
+             layers = <
+                FUNCT_LAYER
+             >;
+        };
+        
+        to-sybm-l {
+             bindings = <&to SYMB_LAYER>;
+             key-positions = <23 24>;
+             layers = <
+                FUNCT_LAYER
+             >;
+        };
+        
+        to-sybm-r {
+             bindings = <&to SYMB_LAYER>;
+             key-positions = <25 26>;
+             layers = <
+                FUNCT_LAYER
+             >;
+        };        
 
         from-layers-to-adj-layer {
             bindings = <&tog ADJ_LAYER>;
