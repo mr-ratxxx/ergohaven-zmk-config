@@ -16,12 +16,13 @@
 
         base {
             bindings = <
-                /* base B L*/
+                /* base B L */
                 &lt MEDIA_LAYER Q
                 &layer_hold BASE_ADD_LAYER W
                 &lt BASE_MIRROR_LAYER E
                 &layer_hold BASE_MIRROR_LAYER R
                 &layer_hold MEDIA_LAYER T
+
                 /* base B R */
                 &layer_hold MEDIA_LAYER Y
                 &layer_hold BASE_MIRROR_LAYER U
@@ -75,6 +76,7 @@
                 &none
                 &none
                 &none
+
                 /* base-add B R */
                 &none
                 &none
@@ -128,6 +130,7 @@
                 &kp I
                 &kp U
                 &kp Y
+
                 /* base-m B R */
                 &kp T
                 &kp R
@@ -181,6 +184,7 @@
                 &msc SCRL_UP
                 &msc SCRL_RIGHT
                 &to BASE_LAYER
+
                 /* nav-r B R */
                 &to BASE_LAYER
                 &mmv MOVE_X(MMV_SLOW_ALT_SPEED_L)
@@ -234,12 +238,14 @@
                 &mmv MOVE_Y(MMV_SLOW_ALT_SPEED_U)
                 &mmv MOVE_X(MMV_SLOW_ALT_SPEED_R)
                 &to BASE_LAYER
+
                 /* nav-l B R */
                 &to BASE_LAYER
                 &msc SCRL_LEFT
                 &msc SCRL_UP
-                &msc SCRL_DOWN                
+                &msc SCRL_DOWN
                 &msc SCRL_RIGHT
+
                 /* nav-l C L */
                 &kp LEFT_ARROW
                 &kp DOWN
@@ -265,6 +271,7 @@
                 &mmv MOVE_Y(MMV_SUPER_FAST_SPEED_U)
                 &mmv MOVE_Y(MMV_SUPER_FAST_SPEED_D)
                 &mmv MOVE_X(MMV_SUPER_FAST_SPEED_R)
+
                 /* nav-l T L */
                 &trans
                 &lt BASE_OVERRIDE_LAYER SPACE
@@ -285,13 +292,14 @@
                 &msc SCRL_UP
                 &msc SCRL_RIGHT
                 &to BASE_LAYER
+
                 /* nav-m-r B R */
                 &to BASE_LAYER
                 &kp LEFT_ARROW
                 &kp UP
                 &kp DOWN
                 &kp RIGHT_ARROW
-                
+
                 /* nav-m-r C L */
                 &kp LGUI
                 &kp LCTRL
@@ -338,11 +346,12 @@
                 &kp UP
                 &kp RIGHT
                 &to BASE_LAYER
+
                 /* nav-m-l B R */
                 &to BASE_LAYER
                 &msc SCRL_LEFT
                 &msc SCRL_UP
-                &msc SCRL_DOWN                
+                &msc SCRL_DOWN
                 &msc SCRL_RIGHT
 
                 /* nav-m-l C L */
@@ -391,6 +400,7 @@
                 &kp N8
                 &kp N7
                 &to BASE_LAYER
+
                 /* num B R */
                 &to BASE_LAYER
                 &kp N7
@@ -444,6 +454,7 @@
                 &kp LEFT_PARENTHESIS
                 &kp RIGHT_PARENTHESIS
                 &to BASE_LAYER
+
                 /* symb B R */
                 &to BASE_LAYER
                 &kp LEFT_PARENTHESIS
@@ -497,6 +508,7 @@
                 &kp C_VOLUME_DOWN
                 &kp C_VOLUME_UP
                 &to BASE_LAYER
+
                 /* media B R */
                 &to BASE_LAYER
                 &kp C_VOLUME_UP
@@ -541,7 +553,7 @@
             >;
             label = "media";
         };
-        
+
         funct {
             bindings = <
                 /* funct B L */
@@ -550,6 +562,7 @@
                 &kp F8
                 &kp F7
                 &to BASE_LAYER
+
                 /* funct B R */
                 &to BASE_LAYER
                 &kp F7
@@ -575,7 +588,7 @@
                 &kp F12
                 &kp F11
                 &kp F10
-                &tog NAV_MOUSE_L_LAYER                
+                &tog NAV_MOUSE_L_LAYER
                 /* funct D R */
                 &tog NAV_MOUSE_R_LAYER
                 &kp F10
@@ -583,17 +596,17 @@
                 &kp F12
                 &kp F3
 
-                /* num T L */
+                /* funct T L */
                 &kp TAB
                 &kp SPACE
                 &kp DEL
-                /* num T R */
+                /* funct T R */
                 &kp ESC
                 &kp CAPS
                 &kp BACKSPACE
             >;
             display-name = "funct";
-        };        
+        };
 
         adj {
             bindings = <
@@ -603,6 +616,7 @@
                 &trans
                 &trans
                 &trans
+
                 /* adj B R */
                 &trans
                 &trans
@@ -663,6 +677,7 @@
                 &kp E
                 &kp R
                 &kp T
+
                 /* base-o B R */
                 &kp Y
                 &kp U
@@ -716,6 +731,7 @@
                 &trans
                 &trans
                 &kp BSLH
+
                 /* base-add-ovv B R */
                 &trans
                 &trans
@@ -747,9 +763,9 @@
                 &kp LBKT
                 &kp RBKT
                 &kp BSLH
+                &trans
 
                 /* base-add-ovv T L */
-                &trans
                 &trans
                 &trans
                 &trans
@@ -757,34 +773,62 @@
                 &trans
                 &trans
                 &trans
-                &trans
             >;
             display-name = "base-add-ovv";
         };
-        
+
         empty {
             bindings = <
                 /* empty B L */
-                &none &none &none &none &none
+                &none
+                &none
+                &none
+                &none
+                &none
+
                 /* empty B R */
-                &none &none &none &none &none
+                &none
+                &none
+                &none
+                &none
+                &none
 
                 /* empty C L */
-                &none &none &none &none &none
+                &none
+                &none
+                &none
+                &none
+                &none
                 /* empty C R */
-                &none &none &none &none &none
+                &none
+                &none
+                &none
+                &none
+                &none
 
                 /* empty D L */
-                &none &none &none &none &none
+                &none
+                &none
+                &none
+                &none
+                &none
                 /* empty D R */
-                &none &none &none &none &none
+                &none
+                &none
+                &none
+                &none
+                &none
 
                 /* empty T L */
-                &none &none &none
+                &none
+                &none
+                &none
                 /* empty T R */
-                &none &none &none
+                &none
+                &none
+                &none
             >;
             display-name = "empty";
-        };        
+        };
     };
 };
