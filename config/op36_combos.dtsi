@@ -875,15 +875,16 @@
 
         base-slash {
             bindings = <&kp SLASH>;
-            key-positions = <17 18>;
+            key-positions = <16 18>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
 
-        base-bslh {
+/*        base-bslh {
             bindings = <&kp BSLH>;
             key-positions = <18 19>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
+*/        
 
         base-lbkt-combos {
             bindings = <&kp LBKT>;
@@ -897,11 +898,12 @@
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
 
-        base-space-combo-r {
+/*        base-space-combo-r {
             bindings = <&kp SPACE>;
             key-positions = <28 29>;
             layers = <BASE_LAYER BASE_ADD_LAYER BASE_OVERRIDE_LAYER BASE_ADD_OVERRIDE_LAYER>;
         };
+*/        
 
         /* ---- base-mirror ---- */
         base-mirror-ru-e {
