@@ -15,56 +15,243 @@
         pg-down-r {
             bindings = <&kp PAGE_DOWN>;
             key-positions = <18 8>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         cmd-pg-up-l {
             bindings = <&kp PAGE_UP>;
             key-positions = <12 2>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         cmd-pg-up-r {
             bindings = <&kp PAGE_UP>;
             key-positions = <7 17>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         m-up-l {
             bindings = <&msc SCRL_UP>;
             key-positions = <12 22>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         m-up-r {
             bindings = <&msc SCRL_UP>;
             key-positions = <17 27>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         m-down-l {
             bindings = <&msc SCRL_DOWN>;
             key-positions = <11 21>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         m-down-r {
             bindings = <&msc SCRL_DOWN>;
             key-positions = <18 28>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         m-left-l {
             bindings = <&msc SCRL_LEFT>;
             key-positions = <10 20>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         m-left-r {
             bindings = <&msc SCRL_LEFT>;
             key-positions = <16 26>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         m-right-l {
             bindings = <&msc SCRL_RIGHT>;
             key-positions = <13 23>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         m-right-r {
             bindings = <&msc SCRL_RIGHT>;
             key-positions = <19 29>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         all-enter-l {
@@ -117,6 +304,23 @@
             bindings = <&kp CAPS>;
             key-positions = <40 41 24 23>;
             require-prior-idle-ms = <150>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                /* FUNCT_LAYER */
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         /* ---- mouse-buttons ---- */
@@ -486,6 +690,23 @@
         to-base-r {
             bindings = <&to BASE_LAYER>;
             key-positions = <6 7 16 17>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                BASE_MIRROR_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NAV_MOUSE_R_LAYER
+                NAV_MOUSE_L_LAYER
+                FUNCT_LAYER
+                NUM_LAYER
+                SYMB_LAYER
+                MEDIA_LAYER
+                ADJ_LAYER
+                BASE_OVERRIDE_LAYER
+                BASE_ADD_OVERRIDE_LAYER
+                EMPTY_LAYER
+            >;
         };
 
         to-base-mirror-l {
@@ -576,37 +797,79 @@
         base-t {
             bindings = <&kp T>;
             key-positions = <1 3>;
-            layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NUM_LAYER
+                FUNCT_LAYER
+            >;
         };
 
         base-y {
             bindings = <&kp Y>;
             key-positions = <6 8>;
-            layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NUM_LAYER
+                FUNCT_LAYER
+            >;
         };
 
         base-g {
             bindings = <&kp G>;
             key-positions = <11 13>;
-            layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NUM_LAYER
+                FUNCT_LAYER
+            >;
         };
 
         base-h {
             bindings = <&kp H>;
             key-positions = <16 18>;
-            layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NUM_LAYER
+                FUNCT_LAYER
+            >;
         };
 
         base-b {
             bindings = <&kp B>;
             key-positions = <21 23>;
-            layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NUM_LAYER
+                FUNCT_LAYER
+            >;
         };
 
         base-n {
             bindings = <&kp N>;
             key-positions = <26 28>;
-            layers = <BASE_LAYER BASE_ADD_LAYER NAV_R_LAYER NAV_L_LAYER NUM_LAYER FUNCT_LAYER>;
+            layers = <
+                BASE_LAYER
+                BASE_ADD_LAYER
+                NAV_R_LAYER
+                NAV_L_LAYER
+                NUM_LAYER
+                FUNCT_LAYER
+            >;
         };
 
         base-slash {
