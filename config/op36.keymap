@@ -608,67 +608,6 @@
             display-name = "funct";
         };
 
-        adj {
-            bindings = <
-                /* adj B L */
-                &trans
-                &trans
-                &trans
-                &trans
-                &trans
-
-                /* adj B R */
-                &trans
-                &trans
-                &trans
-                &trans
-                &studio_unlock
-
-                /* adj C L */
-                &trans
-                &trans
-                &trans
-                &trans
-                &trans
-
-                /* adj C L */
-                &out OUT_BLE
-                &kp C_VOL_DN
-                &kp C_MUTE
-                &kp C_VOL_UP
-                &trans
-                /* adj C R */
-                &to BASE_LAYER
-                &trans
-                &trans
-                &trans
-                &trans
-
-                /* adj D L */
-                &trans
-                &out OUT_USB
-                &kp C_PREV
-                &kp C_PLAY_PAUSE
-                &kp C_NEXT
-                /* adj D R */
-                &to BASE_LAYER
-                &trans
-                &trans
-                &trans
-                &trans
-
-                /* adj T L */
-                &trans
-                &trans
-                &trans
-                /* adj T R */
-                &trans
-                &trans
-                &trans
-            >;
-            display-name = "Adjust";
-        };
-
         base-override {
             bindings = <
                 /* base-o B L */

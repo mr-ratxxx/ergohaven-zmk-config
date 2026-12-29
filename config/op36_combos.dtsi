@@ -27,7 +27,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -49,7 +48,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -71,7 +69,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -93,7 +90,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -115,7 +111,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -137,7 +132,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -159,7 +153,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -181,7 +174,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -203,7 +195,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -225,7 +216,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -247,7 +237,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -270,7 +259,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -293,30 +281,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
-                BASE_OVERRIDE_LAYER
-                BASE_ADD_OVERRIDE_LAYER
-                EMPTY_LAYER
-            >;
-        };
-
-        all-caps-l {
-            bindings = <&kp CAPS>;
-            key-positions = <40 41 24 23>;
-            require-prior-idle-ms = <150>;
-            layers = <
-                BASE_LAYER
-                BASE_ADD_LAYER
-                BASE_MIRROR_LAYER
-                NAV_R_LAYER
-                NAV_L_LAYER
-                NAV_MOUSE_R_LAYER
-                NAV_MOUSE_L_LAYER
-                /* FUNCT_LAYER */
-                NUM_LAYER
-                SYMB_LAYER
-                MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -340,7 +304,6 @@
                 NUM_LAYER
                 SYMB_LAYER */
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
             >;
@@ -358,7 +321,6 @@
                 NUM_LAYER
                 SYMB_LAYER */
                 MEDIA_LAYER
-                ADJ_LAYER
             >;
         };
 
@@ -378,7 +340,6 @@
                 NUM_LAYER
                 SYMB_LAYER */
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
             >;
@@ -396,7 +357,6 @@
                 NUM_LAYER
                 SYMB_LAYER */
                 MEDIA_LAYER
-                ADJ_LAYER
             >;
         };
 
@@ -570,7 +530,6 @@
                 NUM_LAYER
                 /* SYMB_LAYER */
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
             >;
@@ -592,7 +551,6 @@
                 NUM_LAYER
                 /* SYMB_LAYER */
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
             >;
@@ -613,7 +571,6 @@
                 NUM_LAYER
                 /* SYMB_LAYER */
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
             >;
@@ -635,7 +592,6 @@
                 NUM_LAYER
                 /* SYMB_LAYER */
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
             >;
@@ -657,7 +613,6 @@
                 NUM_LAYER
                 /* SYMB_LAYER */
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
             >;
@@ -702,7 +657,6 @@
                 NUM_LAYER
                 SYMB_LAYER
                 MEDIA_LAYER
-                ADJ_LAYER
                 BASE_OVERRIDE_LAYER
                 BASE_ADD_OVERRIDE_LAYER
                 EMPTY_LAYER
@@ -743,12 +697,6 @@
             bindings = <&to NUM_LAYER>;
             key-positions = <15 16>;
             layers = <FUNCT_LAYER>;
-        };
-
-        from-layers-to-adj-layer {
-            bindings = <&tog ADJ_LAYER>;
-            key-positions = <9 8>;
-            layers = <FUNCT_LAYER MEDIA_LAYER ADJ_LAYER>;
         };
 
         to-empty-l {
